@@ -166,4 +166,20 @@ mv ~/workspace/file.md "$PM/新产品线/01-Requirements/"
 
 ---
 
+## 8. 任务完成后文档迁移
+
+完成项目相关任务后，必须将新创建的文档迁移到 iCloud ProductManagement 对应目录：
+
+| 文档类型 | 目标目录 |
+|----------|----------|
+| 需求文档 | 01-Requirements/ |
+| 设计文档 | 02-Design/ |
+| 代码/技术文档 | 03-Development/ |
+| 测试文档 | 04-Testing/ |
+| 发布文档 | 05-Release/ |
+
+**迁移后**：删除本地工作区的产品文档副本（系统文件如 AGENTS.md、SOUL.md 等保留）。
+
+---
+
 *最后更新：2026-04-10*
